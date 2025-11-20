@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 앱 이름 -->
+    <string name="app_name">CARTMATE</string>
+
+    <!-- 메인 화면 -->
+    <string name="main_title">CARTMATE</string>
+    <string name="main_subtitle">스마트한 쇼핑을 시작해보세요</string>
+    <string name="start_ko">시작하기</string>
+
+    <!-- 메뉴 화면 -->
+    <string name="menu_title">CARTMATE</string>
+    <string name="drive">주행 시작</string>
+    <string name="drive_desc">쇼핑을 시작할 준비를 합니다.</string>
+    <string name="purchase">상품 구매</string>
+    <string name="purchase_desc">구매할 상품을 등록합니다.</string>
+    <string name="user_guide">이용 안내</string>
+    <string name="user_guide_desc">카트 사용법을 안내합니다.</string>
+    <string name="product_location">상품 위치 안내</string>
+    <string name="product_location_desc">상품 위치를 찾아드립니다.</string>
+    <string name="btn_go">GO</string>
+
+    <!-- 주행 화면 -->
+    <string name="drive_ready">● 주행 준비 완료</string>
+    <string name="btn_start_drive">주행 시작</string>
+    <string name="btn_stop_drive">주행 종료</string>
+
+    <!-- 이용 안내 -->
+    <string name="guide_title">이용 안내</string>
+    <string name="guide_step1">1. 주행 시작</string>
+    <string name="guide_step1_desc">‘주행 시작’을 누르면 카트가 사용자 인식을 시작합니다. 카트 앞에서 1~2M 거리를 유지해주세요.</string>
+    <string name="guide_step2">2. 쇼핑 시작</string>
+    <string name="guide_step2_desc">카트가 움직이기 시작하면 쇼핑을 시작하세요.</string>
+    <string name="guide_step3">3. 상품 구매</string>
+    <string name="guide_step3_desc">‘상품 구매’ 메뉴에서 바코드를 스캔해 상품을 등록하세요.</string>
+    <string name="guide_step4">4. 상품 위치 확인</string>
+    <string name="guide_step4_desc">‘상품 위치 안내’ 메뉴에서 상품명을 검색해 위치를 확인하세요.</string>
+    <string name="guide_step5">5. 결제 및 종료</string>
+    <string name="guide_step5_desc">‘결제’ 버튼을 눌러 QR코드를 생성하고 결제를 완료하세요.</string>
+
+    <!-- 상품 위치 안내 -->
+    <string name="search_hint">상품명을 입력하세요</string>
+    <string name="search_button">검색</string>
+    <string name="home_description">홈으로 이동</string>
+    <!-- 구매 화면 -->
+    <string name="total_items">총 수량:</string>
+    <string name="total_price">총 금액:</string>
+    <string name="scan_barcode">바코드 스캔</string>
+    <string name="checkout">결제</string>
+    <string name="delete_button_desc">상품 삭제 버튼</string>
+    <string name="home">홈</string>
+
+    <!-- 결제 화면 -->
+    <string name="checkout_summary">결제 요약</string>
+    <!-- 아이콘 설명 -->
+    <string name="drive_icon_desc">주행 시작 아이콘</string>
+    <string name="purchase_icon_desc">상품 구매 아이콘</string>
+    <string name="guide_icon_desc">이용 안내 아이콘</string>
+    <string name="location_icon_desc">상품 위치 안내 아이콘</string>
+
+    <string name="menu_drive">주행 시작</string>
+    <string name="menu_purchase">상품 구매</string>
+    <string name="menu_guide">이용 안내</string>
+    <string name="menu_location">상품 위치 안내</string>
+
+
+    <string name="desc_drive">주행 시작 아이콘</string>
+    <string name="desc_purchase">상품 구매 아이콘</string>
+    <string name="desc_guide">이용 안내 아이콘</string>
+    <string name="desc_location">상품 위치 안내 아이콘</string>
+</resources>

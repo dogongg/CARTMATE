@@ -1,0 +1,49 @@
+<resources>
+    <color name="purple_200">#BB86FC</color>
+    <color name="purple_500">#6200EE</color>
+    <color name="purple_700">#3700B3</color>
+    <color name="teal_200">#03DAC5</color>
+    <color name="teal_700">#018786</color>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+
+    <color name="gray_light">#F5F5F5</color>
+    <color name="gray_medium">#999999</color>
+    <color name="gray_dark">#666666</color>
+
+    <color name="text_primary">#222222</color>
+    <color name="text_secondary">#666666</color>
+    <color name="text_hint">#999999</color>
+    <color name="text_highlight">#3F51B5</color>
+
+    <color name="red">#FF0000</color>
+    <color name="red_soft">#FF5530</color>
+    <color name="button_highlight">#8E44AD</color>
+
+    <color name="pastel_blue">#AEE1F9</color>
+    <color name="pastel_blue_dark">#91D8D8</color>
+
+    <color name="pastel_green">#D0F4DE</color>
+    <color name="pastel_green_dark">#A9D9C8</color>
+
+    <color name="pastel_pink">#FEC2D8</color>
+    <color name="pastel_pink_dark">#E7BFB3</color>
+
+    <color name="pastel_purple">#E4C1F9</color>
+    <color name="pastel_purple_dark">#AC40DD</color>
+
+    <color name="pastel_red">#F9B5B2</color>
+    <color name="pastel_red_dark">#D9C8C9</color>
+
+    <color name="pastel_beige">#FDEDB2</color>
+    <color name="pastel_beige_dark">#E6D0B3</color>
+
+    <color name="pastel_mint">#A2D7C5</color>
+    <color name="stroke_light">#E3F3E0</color>
+
+    <color name="stroke_dark">#444000</color>
+    <color name="accent_soft_yellow">#FFF9C4</color>
+    <color name="accent_soft_orange">#FFD180</color>
+    <color name="gradient_start">#FFEAF6</color>
+    <color name="gradient_end">#C7E9FF</color>
+</resources>
